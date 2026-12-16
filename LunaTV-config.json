@@ -342,7 +342,7 @@
     },
     "weimizy.com": {
       "name": "🔞维密",
-      "api": "https://api.weimizy.com/api.php/provide/vod",
+      "api": "https://api.weimizy.com/api.php/provide/vod/",
       "detail": "https://weimizy.com"
     },
     "huosuzy.com": {
