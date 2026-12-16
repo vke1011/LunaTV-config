@@ -285,6 +285,11 @@
       "name": "🔞星夜",
       "api": "https://xyezy.com/api.php/provide/vod",
       "detail": "https://xyezy.com"
+    },
+    "weimizy.com": {
+      "name": "🔞维密",
+      "api": "https://api.weimizy.com/api.php/provide/vod",
+      "detail": "https://weimizy.com"
     }
   }
 }
