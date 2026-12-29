@@ -31,11 +31,6 @@
       "api": "https://ikunzyapi.com/api.php/provide/vod",
       "detail": "https://ikunzy.com"
     },
-    "www.maoyanzy.com": {
-      "name": "🎬猫眼",
-      "api": "https://api.maoyanapi.top/api.php/provide/vod",
-      "detail": "https://www.maoyanzy.com"
-    },
     "360zy.com": {
       "name": "🎬360",
       "api": "https://360zyzz.com/api.php/provide/vod",
@@ -270,11 +265,6 @@
       "name": "🔞大地",
       "api": "https://dadiapi.com/api.php/provide/vod",
       "detail": "https://dadizy.com"
-    },
-    "yuanlib.com": {
-      "name": "🔞免费",
-      "api": "https://yuanlib.com/api.php/provide/vod",
-      "detail": "https://yuanlib.com"
     },
     "jp98.vip": {
       "name": "🔞精品98",
